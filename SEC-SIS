@@ -2,6 +2,8 @@
 # Same matching rules as CODEOWNERS: the last matching pattern wins. Every path
 # here should also have its own entry in SEC-SCS.
 
+*                                                                               SIS:1.0:static-collisions-dashboard::
+
 # GitHub
 /.github/                                                                       SIS:1.0:github::
 /.github/workflows/                                                             SIS:1.0:github:workflows:
